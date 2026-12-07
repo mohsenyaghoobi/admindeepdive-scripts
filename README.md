@@ -8,4 +8,4 @@ PowerShell scripts from the articles on [admindeepdive.com](https://admindeepdiv
 
 All scripts were tested in a lab tenant. Read them, run them in dry-run or read-only mode first, and test in your own environment before you use them in production.
 
-Author: Mohsen Yaghoobi · [LinkedIn](https://www.linkedin.com/in/mohsenyaghoobi/)
+Author: Mohsen Yaghoobi | [LinkedIn](https://www.linkedin.com/in/mohsenyaghoobi/)

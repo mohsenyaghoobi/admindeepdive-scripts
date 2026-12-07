@@ -15,4 +15,4 @@ and sets it as the default sensitivity label on each document library of that si
 Start with `DryRun = $true` and read the output before you let it change anything.
 Tested in a lab tenant in December 2026. Use at your own risk and test in your own environment first.
 
-Author: Mohsen Yaghoobi, https://admindeepdive.com · License: MIT
+Author: Mohsen Yaghoobi, https://admindeepdive.com | License: MIT
