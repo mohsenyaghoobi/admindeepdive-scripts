@@ -10,7 +10,8 @@
   - Covers team sites (GROUP#0) and private/shared channel sites (TEAMCHANNEL#0/#1).
   - Incremental mode (default): only sites whose content changed in the last
     LookbackMinutes (new teams, new channels, new libraries).
-  - Full mode (FullSync = $true): all sites, e.g. weekly - also catches label changes.
+  - Full mode (FullSync = $true): all sites, e.g. weekly. To pick up team label changes,
+    run it with EnforceMatch = $true (otherwise an existing, outdated default is kept).
   - DryRun = $true: only reports what would change.
 
 .PARAMETER TenantName
